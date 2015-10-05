@@ -1,4 +1,34 @@
 # Zimbra ownCloud Zimlet Admin Install guide
+Zimbra ownCloud Zimlet
+==========
+
+If you find Zimbra ownCloud Zimlet useful and want to support its continued development, you can make donations via:
+- PayPal: info@barrydegraaff.tk
+- Bank transfer: IBAN NL55ABNA0623226413 ; BIC ABNANL2A
+
+Demo video: https://www.youtube.com/watch?v=gfVLE22kJ6o
+
+User manual : http://barrydegraaff.github.io/owncloud/
+
+Integrating ownCloud in Zimbra Collaboration Suite, currently tested on:
+- Windows: Internet Explorer 11, Microsoft Edge, Google Chrome, Firefox
+- Linux: Google Chrome, Firefox
+
+This Zimlet is designed for Zimbra version 8.6.
+
+This Zimlet is not available for use in Zimbra Desktop.
+
+Bugs and feedback: https://github.com/barrydegraaff/owncloud-zimlet/issues
+
+========================================================================
+
+### Install prerequisites
+  - A running Zimbra server with Zimbra Proxy
+  - A running ownCloud server
+  
+If you are not running Zimbra proxy, you can either install it OR run a seperate nginx, apache or other proxy server.
+
+
 ### Configure your Zimbra Server
 Add a reverse proxy on your Zimbra to access ownCloud in the same domain. Open the template file and add the /owncloud location before the final `}`. 
 
@@ -46,3 +76,22 @@ If your ownCloud server does not return the correct domain when using the public
 
     [root@owncloud1 ~]# nano /owncloud/config/config.php   
     'overwritehost' => 'yourdomain.com',    
+
+========================================================================
+
+### License
+
+Copyright (C) 2015  Barry de Graaff
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with this program.  If not, see http://www.gnu.org/licenses/.
