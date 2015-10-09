@@ -13,4 +13,4 @@ In case your ownCloud is installed direclty under your domain https://yourdomain
     [root@owncloud1 ~]# cd /etc/httpd/conf.d/
     [root@owncloud1 ~]# rm -Rf owncloud-custom.conf
     [root@owncloud1 ~]# wget https://raw.githubusercontent.com/barrydegraaff/owncloud-zimlet/master/owncloud/owncloud-custom.conf
-    [root@owncloud1 ~] systemctl restart httpd
+    [root@owncloud1 ~]# systemctl restart httpd
