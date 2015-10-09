@@ -8,7 +8,7 @@ In case your ownCloud is installed in a different location (not /owncloud), for 
     <property name="proxy_location">/oc</property>
     
 ### onwCloud installed directly in https://yourdomain.com/
-In case your ownCloud is installed direclty under your domain https://yourdomain.com/ and  not https://yourdomain.com/owncloud you will have to add that location to your Apache configuration and restart Apache. The following example is for Apache on CentOS 7.
+In case your ownCloud is installed direclty under your domain https://yourdomain.com/ and  not https://yourdomain.com/owncloud you will have to add that location to your Apache configuration and restart Apache. The following example is for Apache on CentOS 7. If you run another distro take a look at the [configuration file](https://raw.githubusercontent.com/barrydegraaff/owncloud-zimlet/master/owncloud/owncloud-custom.conf).
 
     [root@owncloud1 ~]# cd /etc/httpd/conf.d/
     [root@owncloud1 ~]# rm -Rf owncloud-custom.conf
