@@ -3,18 +3,18 @@
       [root@myzimbra ~]# su zimbra
       [zimbra@myzimbra root]$ zmcontrol status
       Host myzimbra.com
-	ldap                    Running
-	mailbox                 Running
-	memcached               Running
-	mta                     Running
-	opendkim                Running
-	proxy                   Running
-	service webapp          Running
-	stats                   Running
-	zimbra webapp           Running
-	zimbraAdmin webapp      Running
-	zimlet webapp           Running
-	zmconfigd               Running
+	   ldap                    Running
+	   mailbox                 Running
+	   memcached               Running
+	   mta                     Running
+	   opendkim                Running
+	   proxy                   Running
+	   service webapp          Running
+	   stats                   Running
+	   zimbra webapp           Running
+	   zimbraAdmin webapp      Running
+	   zimlet webapp           Running
+	   zmconfigd               Running
 
 Please make sure `proxy` is `Running`. If proxy is not running try to start it with `zmcontrol restart` or `zmproxyctl start`. If it does not work, read the rest of this wiki.
 
