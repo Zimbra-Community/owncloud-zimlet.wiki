@@ -55,11 +55,21 @@ If this is not the case, you should download the Zimbra main installer, follow a
 After installation you still need to enable the proxy, please read-on.
 
 
-, check if your proxy is actually proxying your Zimbra web interface, this is what you should see:
+## Check if your proxy is actually proxying your Zimbra web interface
+Even if you installed Zimbra Proxy, it may not be configured to proxy your Zimbra web interface.
+
+Please check with netstat if nginx is running on port 443:
 
     [root@myzimbra ~]# netstat -tulpn | grep :443
     tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      pid/nginx: master 
 
-If you see something else for example java, then your proxy is NOT working and you 
+If you see something else for example java, then your proxy is NOT working and you need to configure nginx:
 
     tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      pid/java
+
+To configure nginx:
+
+    su zimbra
+    cd ~/
+    ./libexec/zmproxyconfig -e -w -o -a 8080:80:8443:443 -x https -H `zmhostname`
+    zmcontrol restart
