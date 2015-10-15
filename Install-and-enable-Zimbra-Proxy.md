@@ -63,10 +63,10 @@ Even if you installed Zimbra Proxy, it may not be configured to proxy your Zimbr
 Please check with netstat if nginx is running on port 443:
 
     [root@myzimbra ~]# netstat -tulpn | grep :443
-    tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      pid/nginx: master
+    tcp     0   0 0.0.0.0:443   0.0.0.0:*   LISTEN   pid/nginx: master
     #this is good! 
 
-    tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      pid/java
+    tcp     0   0 0.0.0.0:443   0.0.0.0:*   LISTEN   pid/java
     #this is NOT good!
 
 If you get nginx than it's all good, do you see java, then your proxy is NOT working and you need to configure:
