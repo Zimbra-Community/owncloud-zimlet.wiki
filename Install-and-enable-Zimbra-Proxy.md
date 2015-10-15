@@ -1,8 +1,8 @@
 ## Check if Zimbra Proxy is running
 
-      [root@myzimbra ~]# su zimbra
-      [zimbra@myzimbra root]$ zmcontrol status
-      Host myzimbra.com
+     [root@myzimbra ~]# su zimbra
+     [zimbra@myzimbra root]$ zmcontrol status
+     Host myzimbra.com
 	   ldap                    Running
 	   mailbox                 Running
 	   memcached               Running
