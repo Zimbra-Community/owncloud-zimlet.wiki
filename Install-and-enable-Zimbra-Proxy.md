@@ -21,7 +21,23 @@ Please make sure `proxy` is `Running`. If proxy is not running try to start it w
 
 ## Did you install Zimbra Proxy?
 
+    [root@myzimbra ~]# yum list installed zimbra*
+    ...
+    Installed Packages
+    zimbra-apache.x86_64                                    8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-apache-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64   
+    zimbra-core.x86_64                                      8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-core-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64     
+    zimbra-ldap.x86_64                                      8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-ldap-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64     
+    zimbra-memcached.x86_64                                 8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-memcached-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64
+    zimbra-mta.x86_64                                       8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-mta-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64      
+    zimbra-proxy.x86_64                                     8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-proxy-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64    
+    zimbra-store.x86_64                                     8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-store-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64    
 
+You should see `zimbra-proxy` and `zimbra-memcached` packages in the list of Installed Packages.
+
+If this is not the case, you should download the Zimbra main installer, follow all the steps needed to install/upgrade Zimbra as you can find in the release notes. Even if you are on the latest version you should run the installer again and select to install proxy and memcached in the install menu:
+
+    Install zimbra-memcached [Y] Y
+    Install zimbra-proxy [Y] Y
 
 
 
