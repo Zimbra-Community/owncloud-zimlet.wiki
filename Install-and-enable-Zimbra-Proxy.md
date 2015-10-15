@@ -66,12 +66,10 @@ Please check with netstat if nginx is running on port 443:
     tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      pid/nginx: master
     #this is good! 
 
-If you see something else for example java, then your proxy is NOT working and you need to configure nginx:
-
     tcp        0      0 0.0.0.0:443             0.0.0.0:*               LISTEN      pid/java
     #this is NOT good!
 
-To configure nginx:
+If you get nginx than it's all good, do you see java, then your proxy is NOT working and you need to configure:
 
     su zimbra
     cd ~/
