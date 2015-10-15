@@ -73,3 +73,7 @@ To configure nginx:
     cd ~/
     ./libexec/zmproxyconfig -e -w -o -a 8080:80:8443:443 -x https -H `zmhostname`
     zmcontrol restart
+
+You should now be able to see your ownCloud login page under the same domain as your Zimbra server: https://zimbraserver.example.com/owncloud/ please continue with the regular install guide.
+
+If you are still having troubles, file a Github issue or go to the #zimbra on freenode.
