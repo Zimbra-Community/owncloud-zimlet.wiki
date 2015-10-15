@@ -32,6 +32,19 @@ Please make sure `proxy` is `Running`. If proxy is not running try to start it w
     zimbra-proxy.x86_64                                     8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-proxy-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64    
     zimbra-store.x86_64                                     8.6.0_GA_1153.RHEL7_64-20141215151110                                  @/zimbra-store-8.6.0_GA_1153.RHEL7_64-20141215151110.x86_64    
 
+    root@ubuntu14-zcs:/etc# dpkg -l | grep -i zimbra
+    ii  zimbra-apache                         8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-core                           8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-dnscache                       8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-ldap                           8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-logger                         8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-memcached                      8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-mta                            8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-proxy                          8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-snmp                           8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-spell                          8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+    ii  zimbra-store                          8.6.0.GA.1153.UBUNTU14.64     amd64        Best email money can buy
+
 You should see `zimbra-proxy` and `zimbra-memcached` packages in the list of Installed Packages.
 
 If this is not the case, you should download the Zimbra main installer, follow all the steps needed to install/upgrade Zimbra as you can find in the release notes. Even if you are on the latest version you should run the installer again and select to install proxy and memcached in the install menu:
@@ -39,7 +52,7 @@ If this is not the case, you should download the Zimbra main installer, follow a
     Install zimbra-memcached [Y] Y
     Install zimbra-proxy [Y] Y
 
-
+After installation you still need to enable the proxy, please read-on.
 
 
 , check if your proxy is actually proxying your Zimbra web interface, this is what you should see:
