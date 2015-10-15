@@ -49,12 +49,12 @@ Please make sure `proxy` is `Running`. If proxy is not running try to start it w
 
 You should see `zimbra-proxy` and `zimbra-memcached` packages in the list of Installed Packages.
 
-If this is not the case, you should download the Zimbra main installer, follow all the steps needed to install/upgrade Zimbra as you can find in the release notes. Even if you are on the latest version you should run the installer again and select to install proxy and memcached in the install menu:
+If this is not the case, you should download the Zimbra installer, follow all the steps needed to install/upgrade Zimbra as you can find in the release notes. Even if you are on the latest version you should run the installer again and select to install proxy and memcached in the install menu:
 
     Install zimbra-memcached [Y] Y
     Install zimbra-proxy [Y] Y
 
-After installation you still need to enable the proxy, please read-on.
+After installation you still need to enable the proxy, please read-on. Don't forget to reinstall patches.
 
 
 ## Check if your proxy is actually proxying your Zimbra web interface
