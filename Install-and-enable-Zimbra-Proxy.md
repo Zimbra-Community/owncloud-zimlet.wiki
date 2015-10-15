@@ -1,3 +1,5 @@
+Please note that wiki pages are provided as a best effort, the steps here may or may not work for you and YOU are responsible for your servers well being.
+
 ## Check if Zimbra Proxy is running
 
     [root@myzimbra ~]# su zimbra
