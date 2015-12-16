@@ -41,7 +41,7 @@ Then log on using the admin account, you should have from your first installatio
 
 To-do, find out:
 
-a. If Zimbra uses STARTTLS by default and
-b. If owncloud uses STARTTLS by default
+1. If Zimbra uses STARTTLS by default and
+1. If owncloud uses STARTTLS by default
 
 See also: https://wiki.zimbra.com/wiki/TLS/STARTTLS_Localconfig_Values
