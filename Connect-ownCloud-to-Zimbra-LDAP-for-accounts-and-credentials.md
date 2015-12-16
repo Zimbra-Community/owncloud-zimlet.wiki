@@ -1,3 +1,5 @@
+This wiki pages describes how to connect ownCloud to Zimbra LDAP, so user accounts and credentials from Zimbra are used in ownCloud. So you only need to maintain accounts on one service.
+
 # Find the LDAP bind user on Zimbra
 
       https://wiki.zimbra.com/wiki/Ajcody-Server-Topics#LDAP_Topics
@@ -34,3 +36,12 @@ In case LDAP app is fooled up, you need to move it away temporary, for example:
 Then log on using the admin account, you should have from your first installation, then move the app back, and reconfigure with your active session the LDAP app again.
 
       mv /tmp/user_ldap /var/www/html/owncloud/apps/
+
+# STARTTLS?
+
+To-do, find out:
+
+a. If Zimbra uses STARTTLS by default and
+b. If owncloud uses STARTTLS by default
+
+See also: https://wiki.zimbra.com/wiki/TLS/STARTTLS_Localconfig_Values
