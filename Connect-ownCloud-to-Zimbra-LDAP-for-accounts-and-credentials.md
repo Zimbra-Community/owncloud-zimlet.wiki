@@ -21,3 +21,16 @@
       UUID Attribute for Users:     <empty>
 
 Hit `Clear Username-LDAP User Mapping` button.
+
+# ownCloud LDAP app is a bit unstable
+
+When you change or add LDAP config in the LDAP app, make sure to do the entire `wizard`, so do all the tabs. Otherwise you changes are NOT applied. Also, if you make an error in the LDAP app config, your session will stay active, but logging on again, may not be possible, not even with a local account.
+
+In case LDAP app is fooled up, you need to move it away temporary, for example:
+
+      rm -Rf /tmp/user_ldap
+      mv /var/www/html/owncloud/apps/user_ldap/ /tmp/
+
+Then log on using the admin account, you should have from your first installation, then move the app back, and reconfigure with your active session the LDAP app again.
+
+      mv /tmp/user_ldap /var/www/html/owncloud/apps/
