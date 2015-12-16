@@ -1,4 +1,4 @@
-# Find the LDAP bind user on ZImbra
+# Find the LDAP bind user on Zimbra
 
       https://wiki.zimbra.com/wiki/Ajcody-Server-Topics#LDAP_Topics
       zimbra$ source ~/bin/zmshutil 
@@ -15,7 +15,7 @@
       Bind Password:  [from above]
       Users DN:       ou=people,dc=example,dc=com
 
-# ownCloud LDAP app expert tab:
+# ownCloud LDAP app expert tab
 
       Internal Username Attribute:  uid
       UUID Attribute for Users:     <empty>
