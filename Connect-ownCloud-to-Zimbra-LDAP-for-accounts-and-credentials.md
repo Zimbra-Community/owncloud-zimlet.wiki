@@ -24,7 +24,7 @@ Hit `Clear Username-LDAP User Mapping` button.
 
 # ownCloud LDAP app is a bit unstable
 
-When you change or add LDAP config in the LDAP app, make sure to do the entire `wizard`, so do all the tabs. Otherwise you changes are NOT applied. Also, if you make an error in the LDAP app config, your session will stay active, but logging on again, may not be possible, not even with a local account.
+When you change or add LDAP config in the LDAP app, make sure to do the entire `wizard`, so do all the tabs. Otherwise your changes are NOT applied. Also, if you make an error in the LDAP app config, your session will stay active, but logging on again may not be possible, not even with a local account.
 
 In case LDAP app is fooled up, you need to move it away temporary, for example:
 
