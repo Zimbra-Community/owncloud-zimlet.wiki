@@ -16,7 +16,7 @@ This Zimlet is designed for Zimbra version 8.6.
 
 This Zimlet is not available for use in Zimbra Desktop.
 
-Bugs and feedback: https://github.com/barrydegraaff/owncloud-zimlet/issues
+Bugs and feedback: https://github.com/Zimbra-Community/owncloud-zimlet/issues
 
 ========================================================================
 
@@ -26,7 +26,8 @@ Bugs and feedback: https://github.com/barrydegraaff/owncloud-zimlet/issues
   
 If you are not running Zimbra proxy, you can either install it OR run a seperate nginx, apache or other proxy server.
 
-For fresh ownCloud installs I recommend to use the [official repository](https://download.owncloud.org/download/repositories/stable/owncloud/).
+For fresh ownCloud installs I recommend to use the [official repository](https://download.owncloud.org/download/repositories/stable/owncloud/). If you do a fresh install of ownCloud, please finalize the installation via the Zimbra proxied url, this will add your Zimbra domain to the list of trusted domains in ownCloud and will avoid unwanted http auth prompts to show up in Zimbra.
+
 
 ### Configure your Zimbra Server
 Add a reverse proxy on your Zimbra to access ownCloud in the same domain. Open the template file and add the /owncloud location before the final `}`. 
@@ -39,7 +40,7 @@ Add a reverse proxy on your Zimbra to access ownCloud in the same domain. Open t
 Note: Depending on your Zimbra Proxy settings you might need to add the reverse proxy rules to a different file, such as when the `zimbraReverseProxyGenConfigPerVirtualHostname` server property is set to TRUE (e.g. /opt/zimbra/conf/nginx/templates/nginx.conf.web.https.template). 
 
 In case your ownCloud is installed in a different location (not /owncloud), for example `/oc` or `/mycloud` see 
-[https://github.com/barrydegraaff/owncloud-zimlet/wiki/ownCloud-in-a-different-location](https://github.com/barrydegraaff/owncloud-zimlet/wiki/ownCloud-in-a-different-location)
+[https://github.com/Zimbra-Community/owncloud-zimlet/wiki/ownCloud-in-a-different-location](https://github.com/Zimbra-Community/owncloud-zimlet/wiki/ownCloud-in-a-different-location)
     
 ##### Install the ownCloud Zimlet
 The recommended method is to deploy using git. (I no longer support zmzimletctl, although that still works.)
@@ -48,7 +49,7 @@ The recommended method is to deploy using git. (I no longer support zmzimletctl,
     [root@myzimbra ~]# apt-get -y install git
     [root@myzimbra ~]# cd ~
     [root@myzimbra ~]# rm owncloud-zimlet -Rf
-    [root@myzimbra ~]# git clone https://github.com/barrydegraaff/owncloud-zimlet
+    [root@myzimbra ~]# git clone https://github.com/Zimbra-Community/owncloud-zimlet
     [root@myzimbra ~]# cd owncloud-zimlet
     [root@myzimbra owncloud-zimlet]# git checkout 0.2.1
     [root@myzimbra owncloud-zimlet]# chmod +rx install-dev.sh
@@ -60,7 +61,7 @@ The recommended method is to deploy using git. (I no longer support zmzimletctl,
 You should now be able to see your ownCloud login page under the same domain as your Zimbra server: https://zimbraserver.example.com/owncloud/ 
 
 If you get an ERROR 404 or you don't see ownCloud see 
-[https://github.com/barrydegraaff/owncloud-zimlet/wiki/Install-and-enable-Zimbra-Proxy](https://github.com/barrydegraaff/owncloud-zimlet/wiki/Install-and-enable-Zimbra-Proxy)
+[https://github.com/Zimbra-Community/owncloud-zimlet/wiki/Install-and-enable-Zimbra-Proxy](https://github.com/Zimbra-Community/owncloud-zimlet/wiki/Install-and-enable-Zimbra-Proxy)
 
 ### Configure your ownCloud Server
 
@@ -68,7 +69,7 @@ If you want to enable link sharing add a php file to you ownCloud installation:
 
     [root@owncloud1 ~]# cd /var/www/html/owncloud/ocs/
     [root@owncloud1 ~]# rm -Rf zcs.php
-    [root@owncloud1 ~]# wget https://raw.githubusercontent.com/barrydegraaff/owncloud-zimlet/master/php/zcs.php
+    [root@owncloud1 ~]# wget https://raw.githubusercontent.com/Zimbra-Community/owncloud-zimlet/master/php/zcs.php
 
 If your ownCloud server does not return the correct domain when using the public share api, you have to set your domain in:
 
@@ -79,6 +80,8 @@ If your ownCloud server does not return the correct domain when using the public
 
 I am sorry to inform you that exporting tgz files is considered broken by Zimbra: [https://bugzilla.zimbra.com/show_bug.cgi?id=101760](https://bugzilla.zimbra.com/show_bug.cgi?id=101760). 
 Installing the proxy may break the tgz export feature a bit more, it is advised you bypass the proxy when using zmmailbox. Please see: [https://bugzilla.zimbra.com/show_bug.cgi?id=101760#c11](https://bugzilla.zimbra.com/show_bug.cgi?id=101760#c11)
+
+
 
 
 
