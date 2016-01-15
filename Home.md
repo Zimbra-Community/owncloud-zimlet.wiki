@@ -51,7 +51,7 @@ The recommended method is to deploy using git. (I no longer support zmzimletctl,
     [root@myzimbra ~]# rm owncloud-zimlet -Rf
     [root@myzimbra ~]# git clone https://github.com/Zimbra-Community/owncloud-zimlet
     [root@myzimbra ~]# cd owncloud-zimlet
-    [root@myzimbra owncloud-zimlet]# git checkout 0.2.1
+    [root@myzimbra owncloud-zimlet]# git checkout 0.3.0
     [root@myzimbra owncloud-zimlet]# chmod +rx install-dev.sh
     [root@myzimbra owncloud-zimlet]# ./install-dev.sh
     [root@myzimbra owncloud-zimlet]# su zimbra
@@ -89,7 +89,7 @@ Installing the proxy may break the tgz export feature a bit more, it is advised 
 
 ### License
 
-Copyright (C) 2015  Barry de Graaff
+Copyright (C) 2015-2016  Barry de Graaff
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
