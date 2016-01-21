@@ -9,4 +9,4 @@ Get a copy of the source and run build.sh:
       [root@myzimbra owncloud-zimlet]# git checkout <version number here>
       [root@myzimbra owncloud-zimlet]#./build.sh <version number here>
       
-Where <version number here> is something like 0.1.9, see https://github.com/Zimbra-Community/owncloud-zimlet/tags for options.
+Where < version number here > is something like 0.1.9, see https://github.com/Zimbra-Community/owncloud-zimlet/tags for options.
