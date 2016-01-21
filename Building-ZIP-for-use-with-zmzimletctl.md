@@ -6,7 +6,7 @@ Get a copy of the source and run build.sh:
       [root@myzimbra ~]# rm owncloud-zimlet -Rf
       [root@myzimbra ~]# git clone https://github.com/Zimbra-Community/owncloud-zimlet
       [root@myzimbra ~]# cd owncloud-zimlet
-      [root@myzimbra owncloud-zimlet]# git checkout 0.1.9
-      [root@myzimbra owncloud-zimlet]#./build.sh 0.1.9
+      [root@myzimbra owncloud-zimlet]# git checkout <version number here>
+      [root@myzimbra owncloud-zimlet]#./build.sh <version number here>
       
-Where 0.1.9 is the version number you are building.
+Where <version number here> is something like 0.1.9, see https://github.com/Zimbra-Community/owncloud-zimlet/tags for options.
