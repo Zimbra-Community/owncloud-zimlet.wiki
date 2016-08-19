@@ -1,9 +1,9 @@
 # Roadmap
 
-The ownCloud Zimlet currently is designed for Zimbra 8.6, at this time it is not being developed or tested for Zimbra 8.7.
+The **ownCloud Zimlet** currently is designed for Zimbra 8.6, at this time it is not being developed or tested for Zimbra 8.7.
 
 
-The newer WebDAV Zimlet is in development and is designed for Zimbra 8.7. A beta version is available for install.
+The newer **WebDAV Zimlet** is in development and is designed for Zimbra 8.7. A beta version is available for install.
 
 The following features will be added to the next release, and is scheduled to be release before September 20th 2016:
 
