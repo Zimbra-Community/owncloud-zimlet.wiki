@@ -9,3 +9,5 @@ Add a reverse proxy on your Zimbra to access your DAV server. Open the template 
 
 then do : zmproxyctl restart
 
+## Example configuration
+![Example configuration](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/example-properties.png)
