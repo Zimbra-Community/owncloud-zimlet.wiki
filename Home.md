@@ -8,10 +8,10 @@ The newer **WebDAV Client** is in development and is designed for Zimbra 8.7. A 
 The following features will be added to the next release, and is scheduled to be release before September 20th 2016:
 
 1. _Optionally set a password when sharing via link (ownCloud / Nextcloud only) [this is completed]_
-2. Option NOT to store the DAV path on the server.
+2. _Option NOT to store the DAV path on the server. [this is completed]_
 3. _Fix 8.7 regression around selecting various types. (conversations and messages) See Github issue. [this is completed]_
 4. Attach mails from DAV, using serverside Java, don't send attachment via the client.
-5. Simplified installer.
+5. _Simplified installer. [this is completed]_
 
 
 The following features are requested by people, but are as of yet unplanned:
