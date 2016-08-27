@@ -16,7 +16,7 @@ The following features will be added to the next release, and is scheduled to be
 
 The following features are requested by people, but are as of yet unplanned:
 
-1. Preview documents, images, etc.
+1. _Preview documents, images, etc.[works for mp3,mp4,webm,ogg,ogv,pdf,jpg,jpeg,png,txt]_
 2. Add the possibility of choise webdav/owncloud folder when you save an attachment or email to WebDAV (on every upload).
 3. Possibility of share folders with other Zimbra accounts.4. 
 4. Upload files with drag&drop.
