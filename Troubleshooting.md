@@ -26,3 +26,19 @@ https://wiki.zimbra.com/wiki/Installing_a_Comodo_SSL_Certificate_on_Zimbra_Colla
 For 8.7:
 
      [root@myzimbra ~]# /opt/zimbra/common/bin/keytool -import -alias new -keystore /opt/zimbra/common/etc/java/cacerts -storepass changeit -file /root/comodo.crt
+
+If you do not know how to get your SSL cert and chain, but it is configured on an ownCloud instance you can download the cert chain from there, convert it and import it in java. Use a linux distro if you want easy access to openssl.
+
+First open your browser, in this case Google Chrome, click the green lock (in the addressbar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
+
+![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/eget-cert-from-online-server.png)
+
+Using openssl convert the downloaded file to proper format:
+
+     openssl x509 -outform der -in -.inova.com.br -out your-cert.crt
+
+Then import it in Zimbra (8.7):
+
+     /opt/zimbra/common/bin/keytool -import -alias new2 -keystore /opt/zimbra/common/etc/java/cacerts -storepass changeit -file /root/your-cert.crt
+
+After a `zmcontrol restart`, you should be good to go.
