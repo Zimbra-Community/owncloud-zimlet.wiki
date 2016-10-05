@@ -23,7 +23,7 @@ You can install the SSL cert chain for ANY online ownCloud/WebDAV server using y
 
 First open your browser, in this case Google Chrome, click the green lock (in the address-bar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
 
-![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png)
+![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png) https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png
 
 Using openssl, convert the downloaded file to proper format:
 
