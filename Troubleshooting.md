@@ -19,22 +19,13 @@ Look `/opt/zimbra/log/mailbox.log` most of the times it offers clues.
 You can work around this by disabling SNI, `nano /opt/zimbra/conf/localconfig.xml` and add to the `mailboxd_java_options` value `-Djsse.enableSNIExtension=false`. Issue a `zmcontrol restart`.
 
 ## SunCertPathBuilderException: unable to find valid certification path to requested target
-Your SSL certificate is not trusted because missing certification path. For example for Comodo:
-https://wiki.zimbra.com/wiki/Installing_a_Comodo_SSL_Certificate_on_Zimbra_Collaboration
+You can install the SSL cert chain for ANY online ownCloud/WebDAV server using your Internet browser. This works even if you are not the administrator of the ownCloud/WebDAV server. This assumes ownCloud/WebDAV was already running when you installed WebDAV Client. 
 
-For 8.7:
-
-     [root@myzimbra ~]# /opt/zimbra/common/bin/keytool -import -alias new -keystore /opt/zimbra/common/etc/java/cacerts -storepass changeit -file /root/comodo.crt
-
-### Get the SSL cert of ANY online server
-
-If you do not know how to get your SSL cert and chain, but it is configured on an ownCloud instance you can download the cert chain from there, convert it and import it in java. Use a linux distro if you want easy access to openssl.
-
-First open your browser, in this case Google Chrome, click the green lock (in the addressbar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
+First open your browser, in this case Google Chrome, click the green lock (in the address-bar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
 
 ![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png)
 
-Using openssl convert the downloaded file to proper format:
+Using openssl, convert the downloaded file to proper format:
 
      openssl x509 -outform der -in -.inova.com.br -out your-cert.crt
 
