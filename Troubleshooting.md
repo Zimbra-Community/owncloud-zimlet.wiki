@@ -11,3 +11,9 @@ then do : zmproxyctl restart
 
 ## Example configuration
 ![Example configuration](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/example-properties.png)
+
+## Check the server log
+Look `/opt/zimbra/log/mailbox.log` most of the times it offers clues.
+
+## ZAL SOAP Unknown Exception: javax.net.ssl.SSLProtocolException: handshake alert: unrecognized_name
+You can work around this by disabling SNI, `nano /opt/zimbra/conf/localconfig.xml` and add to the `mailboxd_java_options` value `-Djsse.enableSNIExtension=false`. Issue a `zmcontrol restart`.
