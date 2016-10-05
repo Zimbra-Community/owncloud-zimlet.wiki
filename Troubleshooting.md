@@ -31,7 +31,7 @@ If you do not know how to get your SSL cert and chain, but it is configured on a
 
 First open your browser, in this case Google Chrome, click the green lock (in the addressbar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
 
-![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/eget-cert-from-online-server.png)
+![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png)
 
 Using openssl convert the downloaded file to proper format:
 
