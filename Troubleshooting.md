@@ -16,7 +16,7 @@ then do : zmproxyctl restart
 Look `/opt/zimbra/log/mailbox.log` most of the times it offers clues.
 
 ## ZAL SOAP Unknown Exception: javax.net.ssl.SSLProtocolException: handshake alert: unrecognized_name
-You can work around this by disabling SNI, `nano /opt/zimbra/conf/localconfig.xml` and add to the `mailboxd_java_options` value `-Djsse.enableSNIExtension=false`. Issue a `zmcontrol restart`.
+You can work around this by adding you SSL cert to the Zimbra keystore (read further under unable to find valid certification path below) OR disabling SNI, `nano /opt/zimbra/conf/localconfig.xml` and add to the `mailboxd_java_options` value `-Djsse.enableSNIExtension=false`. Issue a `zmcontrol restart`.
 
 ## SunCertPathBuilderException: unable to find valid certification path to requested target
 You can install the SSL cert chain for ANY online ownCloud/WebDAV server using your Internet browser. This works even if you are not the administrator of the ownCloud/WebDAV server. This assumes ownCloud/WebDAV was already running when you installed WebDAV Client. 
