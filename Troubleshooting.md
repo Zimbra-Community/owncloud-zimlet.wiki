@@ -17,3 +17,7 @@ Look `/opt/zimbra/log/mailbox.log` most of the times it offers clues.
 
 ## ZAL SOAP Unknown Exception: javax.net.ssl.SSLProtocolException: handshake alert: unrecognized_name
 You can work around this by disabling SNI, `nano /opt/zimbra/conf/localconfig.xml` and add to the `mailboxd_java_options` value `-Djsse.enableSNIExtension=false`. Issue a `zmcontrol restart`.
+
+## SunCertPathBuilderException: unable to find valid certification path to requested target
+Your SSL certificate is not trusted because missing certification path. For example for Comodo:
+https://wiki.zimbra.com/wiki/Installing_a_Comodo_SSL_Certificate_on_Zimbra_Collaboration
