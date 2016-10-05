@@ -21,3 +21,8 @@ You can work around this by disabling SNI, `nano /opt/zimbra/conf/localconfig.xm
 ## SunCertPathBuilderException: unable to find valid certification path to requested target
 Your SSL certificate is not trusted because missing certification path. For example for Comodo:
 https://wiki.zimbra.com/wiki/Installing_a_Comodo_SSL_Certificate_on_Zimbra_Collaboration
+
+
+For 8.7:
+
+     [root@myzimbra ~]# /opt/zimbra/common/bin/keytool -import -alias new -keystore /opt/zimbra/common/etc/java/cacerts -storepass changeit -file /root/comodo.crt
