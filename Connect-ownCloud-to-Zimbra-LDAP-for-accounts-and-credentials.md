@@ -7,7 +7,7 @@ This wiki pages describes how to connect ownCloud to Zimbra LDAP, so user accoun
       zimbra$ zmsetvars 
       echo $zimbra_ldap_password
       echo $zimbra_ldap_userdn
-      echo ldapsearch -x -H $ldap_master_url -D $zimbra_ldap_userdn -w $zimbra_ldap_password "mail=admin*"
+      ldapsearch -x -H $ldap_master_url -D $zimbra_ldap_userdn -w $zimbra_ldap_password "mail=admin*"
 
 # Enable ownCloud LDAP app
 
