@@ -33,4 +33,9 @@ Then import it in Zimbra (8.7):
 
      /opt/zimbra/common/bin/keytool -import -alias new2 -keystore /opt/zimbra/common/etc/java/cacerts -storepass changeit -file /root/your-cert.crt
 
+Then import it in Zimbra (8.6):
+
+     /opt/zimbra/j2sdk-20140721/jre/bin/keytool -import -alias new2 -keystore /opt/zimbra/j2sdk-20140721/jre/lib/security/cacerts -storepass changeit -file /root/your-cert.crt 
+
+
 After a `zmcontrol restart`, you should be good to go.
