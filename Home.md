@@ -20,4 +20,4 @@ The following features are requested by people, but are as of yet unplanned:
 4. Upload files with drag&drop.
 5. Version control on files (like briefcase).
 6. _Support of multiple languages using .properties files. We can support spanish and catalan translations.[90% used language strings from core Zimbra, so we don't need properties files.]_
-7. Sorting filelist by clicking a column header.
+7. _Sorting filelist by clicking a column header._
