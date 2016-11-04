@@ -14,7 +14,7 @@ The newer **WebDAV Client** is in development and is designed for Zimbra 8.7. A 
 
 The following features are requested by people, but are as of yet unplanned:
 
-1. _Preview documents, images, etc.[works for pdf,jpg,jpeg,png,txt,mp4,webm], with optional LibreOffice conversion enabled also: docx,doc,xlsx,xls,pptx,ppt,odt,ods,odp,djvu_
+1. _Preview documents, images, etc.[works for pdf,jpg,jpeg,png,txt,mp4,webm], with optional LibreOffice conversion enabled also: docx,doc,xlsx,xls,pptx,ppt,odt,ods,odp. On CentOS 7 only: djvu_
 2. _Add the possibility of choise webdav/owncloud folder when you save an attachment or email to WebDAV (on every upload).[this is completed]_
 3. Possibility of share folders with other Zimbra accounts.4. 
 4. Upload files with drag&drop.
