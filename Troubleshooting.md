@@ -21,7 +21,9 @@ You can work around this by adding you SSL cert to the Zimbra keystore (read fur
 ## SunCertPathBuilderException: unable to find valid certification path to requested target
 You can install the SSL cert chain for ANY online ownCloud/WebDAV server using your Internet browser. This works even if you are not the administrator of the ownCloud/WebDAV server. This assumes ownCloud/WebDAV was already running when you installed WebDAV Client. 
 
-First open your browser, in this case Google Chrome, click the green lock (in the address-bar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
+If you have OpenSSL installed: openssl s_client -connect servername:port, copy paste the cert from -----BEGIN CERTIFICATE----- to -----END CERTIFICATE----- in a file on your server (eg. /root/your-cert.pem). Then import using below command.
+
+Or open your browser, in this case Google Chrome, click the green lock (in the address-bar on the left) -> details -> View certificate -> Details -> Export. In the save-as prompt set the type to `Base64-encoded ASCII, certificate chain`.
 
 ![view cert in chrome](https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png) https://raw.githubusercontent.com/wiki/Zimbra-Community/owncloud-zimlet/get-cert-from-online-server.png
 
