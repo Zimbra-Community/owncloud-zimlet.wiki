@@ -1,3 +1,5 @@
+Also check the known issues: [https://github.com/Zimbra-Community/owncloud-zimlet#known-issues-and-troubleshooting](https://github.com/Zimbra-Community/owncloud-zimlet#known-issues-and-troubleshooting)
+
 If you have trouble connecting to your DAV server, e.g. wrong SSL certificate or unsupported NGINX proxy.
 Add a reverse proxy on your Zimbra to access your DAV server. Open the template file and add the 
 /owncloud location before the final }.
