@@ -12,17 +12,17 @@ and or wildcard certs.
 
 https://github.com/Zimbra-Community/pgp-zimlet/blob/stable/kvm/centos7-ext4.cfg
 
-yum groupinstall "Basic Web Server"
-systemctl start httpd
+      yum groupinstall "Basic Web Server"
+      systemctl start httpd
 
-yum install certbot
-yum install certbot-apache
-certbot --apache
+      yum install certbot
+      yum install certbot-apache
+      certbot --apache
 
- - Congratulations! Your certificate and chain have been saved at:
-   /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/fullchain.pem
-   Your key file has been saved at:
-   /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/privkey.pem
+       - Congratulations! Your certificate and chain have been saved at:
+         /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/fullchain.pem
+         Your key file has been saved at:
+         /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/privkey.pem
 
 Apache stays on port 443, because that works with Let's Encrypt.
 
