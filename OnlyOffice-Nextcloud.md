@@ -26,30 +26,30 @@ https://github.com/Zimbra-Community/pgp-zimlet/blob/stable/kvm/centos7-ext4.cfg
 
 Apache stays on port 443, because that works with Let's Encrypt.
 
-yum -y install docker
-systemctl enable docker
-systemctl start docker
+      yum -y install docker
+      systemctl enable docker
+      systemctl start docker
 
-#https://github.com/ONLYOFFICE/Docker-DocumentServer
+https://github.com/ONLYOFFICE/Docker-DocumentServer
 
-mkdir -p /app/onlyoffice/DocumentServer/data/certs/
-cp /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/fullchain.pem /app/onlyoffice/DocumentServer/data/certs/onlyoffice.crt
-cp /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/privkey.pem /app/onlyoffice/DocumentServer/data/certs/onlyoffice.key
-cd  /app/onlyoffice/DocumentServer/data/certs/
-openssl dhparam -out dhparam.pem 2048
+      mkdir -p /app/onlyoffice/DocumentServer/data/certs/
+      cp /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/fullchain.pem       /app/onlyoffice/DocumentServer/data/certs/onlyoffice.crt
+      cp /etc/letsencrypt/live/onlyoffice.barrydegraaff.tk/privkey.pem       /app/onlyoffice/DocumentServer/data/certs/onlyoffice.key
+      cd  /app/onlyoffice/DocumentServer/data/certs/
+      openssl dhparam -out dhparam.pem 2048
 
-[root@onlyoffice ~]# ls /app/onlyoffice/DocumentServer/data/certs/
-dhparam.pem  onlyoffice.crt  onlyoffice.key  onlyoffice.pem
+      [root@onlyoffice ~]# ls /app/onlyoffice/DocumentServer/data/certs/
+      dhparam.pem  onlyoffice.crt  onlyoffice.key  onlyoffice.pem
 
 
-firewall-cmd --add-port=8443/udp --permanent
-firewall-cmd --add-port=8443/tcp --permanent
-firewall-cmd --reload
+      firewall-cmd --add-port=8443/udp --permanent
+      firewall-cmd --add-port=8443/tcp --permanent
+      firewall-cmd --reload
 
-#Remove all running containers, there should be none
-docker rm -f $(docker ps -a -q) 
+      #Remove all running containers, there should be none
+      docker rm -f $(docker ps -a -q) 
 
-docker run -i -t -d --restart always --name onlyoffice-document-server -p 8443:443     -v /app/onlyoffice/DocumentServer/data:/var/www/onlyoffice/Data  onlyoffice/documentserver
+      docker run -i -t -d --restart always --name onlyoffice-document-server -p 8443:443     -v /app/onlyoffice/DocumentServer/data:/var/www/onlyoffice/Data  onlyoffice/documentserver
 
 Now you can look at https://onlyoffice.barrydegraaff.tk:8443/welcome/ 
 and see the Document Server running. Install and configure `OnlyOffice` app under
