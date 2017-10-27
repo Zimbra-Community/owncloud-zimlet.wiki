@@ -71,6 +71,7 @@ In the current version of DS you may restrict access from alternative ownCloud, 
                    "useforrequest": true,
                    "errorcode": 403
                  }
+
 After editing configuration file use the command 'supervisorctl restart all'.
 As you are using Docker version at first enter the container with 'docker exec -it container_ID /bin/bash' and then perform previously mentioned operations.
 Thank you for the interest in ONLYOFFICE.
