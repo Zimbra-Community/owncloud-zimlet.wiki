@@ -33,8 +33,8 @@ Apache stays on port 443, because that works with Let's Encrypt.
 https://github.com/ONLYOFFICE/Docker-DocumentServer
 
       mkdir -p /app/onlyoffice/DocumentServer/data/certs/
-      cp /etc/letsencrypt/live/onlyoffice.domain.com/fullchain.pem       /app/onlyoffice/DocumentServer/data/certs/onlyoffice.crt
-      cp /etc/letsencrypt/live/onlyoffice.domain.com/privkey.pem       /app/onlyoffice/DocumentServer/data/certs/onlyoffice.key
+      cp /etc/letsencrypt/live/onlyoffice.domain.com/fullchain.pem /app/onlyoffice/DocumentServer/data/certs/onlyoffice.crt
+      cp /etc/letsencrypt/live/onlyoffice.domain.com/privkey.pem /app/onlyoffice/DocumentServer/data/certs/onlyoffice.key
       cd  /app/onlyoffice/DocumentServer/data/certs/
       openssl dhparam -out dhparam.pem 2048
 
