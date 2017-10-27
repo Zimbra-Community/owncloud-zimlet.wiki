@@ -1,5 +1,5 @@
 # Configuring Collabora / Libre Office Online (lool)
-Collabora is an online editor, similar to Google Docs, but then in Nextcloud.
+Collabora is an online editor, similar to Google Docs, but then in Nextcloud. It is not very stable this way, you have been warned.
 
 Please note that there is no way yet to use Collabora behind a reverse proxy or to install Collabora on a different server than Nextcloud. This means you either need to use a non standard port for Nextcloud (aka not 443) or give a separate external IPv4 address to the server.
 
