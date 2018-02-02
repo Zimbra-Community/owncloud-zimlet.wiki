@@ -88,7 +88,6 @@ And the contents of /usr/local/sbin/refresh_docker.sh
       #!/bin/bash
       /bin/cp -f /etc/letsencrypt/live/onlyoffice.domain.com/fullchain.pem /app/onlyoffice/DocumentServer/data/certs/onlyoffice.crt
       /bin/cp -f /etc/letsencrypt/live/onlyoffice.domain.com/privkey.pem  /app/onlyoffice/DocumentServer/data/certs/onlyoffice.key
-
       /usr/bin/systemctl restart httpd
       /usr/bin/docker rm -f $(/usr/bin/docker ps -a -q)
       /usr/bin/docker rmi $(docker images -q)
