@@ -55,6 +55,9 @@ https://github.com/ONLYOFFICE/Docker-DocumentServer
       [root@onlyoffice ~]# ls /app/onlyoffice/DocumentServer/data/certs/
       dhparam.pem  onlyoffice.crt  onlyoffice.key  onlyoffice.pem
 
+      #CentOS 7 is old and the SELinux does not work well with docker.
+      setenforce 0
+      nano /etc/sysconfig/selinux # set enforcing to permissive
 
       firewall-cmd --add-port=8443/udp --permanent
       firewall-cmd --add-port=8443/tcp --permanent
