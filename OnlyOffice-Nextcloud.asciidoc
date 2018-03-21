@@ -19,6 +19,15 @@ https://github.com/Zimbra-Community/pgp-zimlet/blob/stable/kvm/centos7-ext4.cfg
       firewall-cmd --add-service=https --permanent
       firewall-cmd --reload
 
+      cat > /etc/httpd/conf.d/no-ssl.conf << EOF
+      <VirtualHost *:80>
+         ServerName onlyoffice.domain.com
+         DocumentRoot /var/www/html
+      </VirtualHost>
+      EOF
+
+
+
       yum install certbot
       yum install certbot-apache
       certbot --apache
