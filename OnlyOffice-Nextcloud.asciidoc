@@ -19,7 +19,7 @@ https://github.com/Zimbra-Community/pgp-zimlet/blob/stable/kvm/centos7-ext4.cfg
       firewall-cmd --add-service=https --permanent
       firewall-cmd --reload
 
-      #onlyoffice needs port 80 the first time.
+      #In some cases Let's Encrypt needs port 80 the first time, you can try and get the cert w/o port 80 first or enable it now:
       cat > /etc/httpd/conf.d/no-ssl.conf << EOF
       <VirtualHost *:80>
          ServerName onlyoffice.domain.com
