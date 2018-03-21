@@ -15,6 +15,7 @@ https://github.com/Zimbra-Community/pgp-zimlet/blob/stable/kvm/centos7-ext4.cfg
       yum groupinstall "Basic Web Server"
       systemctl start httpd
       systemctl enable httpd
+      firewall-cmd --add-service=http --permanent
       firewall-cmd --add-service=https --permanent
       firewall-cmd --reload
 
