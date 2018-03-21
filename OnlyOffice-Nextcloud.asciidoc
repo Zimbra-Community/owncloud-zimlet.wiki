@@ -58,7 +58,7 @@ Done!
 
 # Restrict users
 
-Run above docker command and add `-e JWT_ENABLED=true -e JWT_SECRET=yoursecret-here`. You can get a secret by doing `pwgen 30` or `head -c 30 /dev/urandom | base64`. You must also configure the secret in the Zimlet see Readme.md: `owncloud_zimlet_onlyoffice_secret`.
+Run above docker command and add `-e JWT_ENABLED=true -e JWT_SECRET=yoursecret-here`. You can get a secret by doing `pwgen 30` or `head -c 30 /dev/urandom | base64`. You must also configure the secret in the Zimlet see README.md: `owncloud_zimlet_onlyoffice_secret`.
 
 # Automatic update of Let's Encrypt Certificate and docker document server
 
