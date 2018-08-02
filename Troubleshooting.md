@@ -1,7 +1,7 @@
 Also check the known issues: [https://github.com/Zimbra-Community/owncloud-zimlet#known-issues-and-troubleshooting](https://github.com/Zimbra-Community/owncloud-zimlet#known-issues-and-troubleshooting)
 
 If you have trouble connecting to your DAV server, e.g. wrong SSL certificate or unsupported NGINX proxy.
-Add a reverse proxy on your Zimbra to access your DAV server. For configuration details see [this page](https://github.com/Zimbra-Community/owncloud-zimlet/wiki/Serving-Nextcloud-ownCloud-behind-Zimbra's-nginx)
+Add a reverse proxy on your Zimbra to access your DAV server. For configuration details see [this page](https://github.com/Zimbra-Community/owncloud-zimlet/wiki/Serving-Nextcloud-ownCloud-behind-Zimbra's-nginx).
 
 Set in Nextcloud/ownCloud config the setting: `'overwritehost' => 'yourdomain.com',`.
 
