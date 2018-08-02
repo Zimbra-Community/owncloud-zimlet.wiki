@@ -11,7 +11,7 @@ Add a reverse proxy on your Zimbra to access your DAV server. Open the template 
 
 then do : zmproxyctl restart
 
-PLEASE NOTE THAT USING ZIMBRA PROXY, WILL GIVE YOU OTHER ISSUES, SO ONLY USE IT FOR DEBUGGING https://github.com/Zimbra-Community/owncloud-zimlet/issues/135
+For configuration details see [this page](https://github.com/Zimbra-Community/owncloud-zimlet/wiki/Serving-Nextcloud-ownCloud-behind-Zimbra's-nginx)
 
 Set in Nextcloud/ownCloud config the setting: `'overwritehost' => 'yourdomain.com',`.
 
