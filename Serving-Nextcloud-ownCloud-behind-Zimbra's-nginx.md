@@ -20,5 +20,6 @@ The possibly conflicting line is the one below
 location ~* /(service|principals|dav|\.well-known|home|octopus|shf|user|certauth|spnegoauth|(zimbra/home)|(zimbra/user))/
 ```
 
+Now just run `zmproxyctl restart` as zimbra user and you're done.
 
 **Warning**: the template file will be overwritten in case of reinstall/upgrade, so you will need to remember to patch it after one of these events
