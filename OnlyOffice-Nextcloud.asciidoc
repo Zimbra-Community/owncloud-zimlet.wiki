@@ -100,7 +100,6 @@ And the contents of /usr/local/sbin/check_service_health
          echo "OnlyOffice appears to be running";
          exit;
       fi
-      
       echo "OnlyOffice appears to be NOT running, flushing the instance"
       /usr/local/sbin/refresh_docker.sh
       
