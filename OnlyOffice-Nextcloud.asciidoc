@@ -96,7 +96,7 @@ And the contents of /usr/local/sbin/refresh_docker.sh
 And the contents of /usr/local/sbin/check_service_health
 
       #!/bin/bash
-      if [ $(/usr/bin/curl -v --silent -k https://onlyoffice.zetalliance.org:9071/welcome/ 2>&1 | /usr/bin/grep "Document Server is running" | /usr/bin/wc -l) -eq "1" ]; then
+      if [ $(/usr/bin/curl -v --silent -k https://onlyoffice.domain.com:8443/welcome/ 2>&1 | /usr/bin/grep "Document Server is running" | /usr/bin/wc -l) -eq "1" ]; then
          echo "OnlyOffice appears to be running";
          exit;
       fi
