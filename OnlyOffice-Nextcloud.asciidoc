@@ -77,10 +77,11 @@ Done!
 
 Run above docker command and add `-e JWT_ENABLED=true -e JWT_SECRET=yoursecret-here`. You can get a secret by doing `pwgen 30` or `head -c 30 /dev/urandom | base64`. You must also configure the secret in the Zimlet see README.md: `owncloud_zimlet_onlyoffice_secret`.
 
-# Automatic update of Let's Encrypt Certificate and docker document server
+# Automatic update of Let's Encrypt Certificate and docker document server and health check
 
       crontab -e
       3 3 * * * /usr/bin/certbot renew --post-hook "/usr/local/sbin/refresh_docker.sh"
+      * * * * * /usr/local/sbin/check_service_health
 
 And the contents of /usr/local/sbin/refresh_docker.sh
 
@@ -92,5 +93,15 @@ And the contents of /usr/local/sbin/refresh_docker.sh
       /usr/bin/docker rmi $(docker images -q)
       /usr/bin/docker run -i -t -d --restart always --name onlyoffice-document-server -p 8443:443     -v /app/onlyoffice/DocumentServer/data:/var/www/onlyoffice/Data  onlyoffice/documentserver
 
+And the contents of /usr/local/sbin/check_service_health
 
+      #!/bin/bash
+      if [ $(/usr/bin/curl -v --silent -k https://onlyoffice.zetalliance.org:9071/welcome/ 2>&1 | /usr/bin/grep "Document Server is running" | /usr/bin/wc -l) -eq "1" ]; then
+         echo "OnlyOffice appears to be running";
+         exit;
+      fi
+      
+      echo "OnlyOffice appears to be NOT running, flushing the instance"
+      /usr/local/sbin/refresh_docker.sh
+      
 Done!
