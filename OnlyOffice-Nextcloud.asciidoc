@@ -81,7 +81,7 @@ Run above docker command and add `-e JWT_ENABLED=true -e JWT_SECRET=yoursecret-h
 
       crontab -e
       3 3 * * * /usr/bin/certbot renew --post-hook "/usr/local/sbin/refresh_docker.sh"
-      * * * * * /usr/local/sbin/check_service_health
+      1,10,20,30,40,50 * * * * /usr/local/sbin/check_service_health
 
 And the contents of /usr/local/sbin/refresh_docker.sh
 
