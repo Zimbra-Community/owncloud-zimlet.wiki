@@ -19,4 +19,20 @@ Example for Xenial
 You may need to install additional dependencies.
 
       apt install xfonts-75dpi
- 
+
+## CentOS
+Remove repo installed broken wkhtmltopdf.
+
+      yum remove wkhtmltopdf
+
+Download the latest rpm release matching your CentOS from https://github.com/wkhtmltopdf/wkhtmltopdf/releases (click assets!)
+
+Example for CentOS7
+
+      wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox-0.12.5-1.centos7.x86_64.rpm
+      rpm -i wkhtmltox-1:0.12.5-1.centos7.x86_64
+
+You may need to install additional dependencies.
+
+      yum install xorg-x11-fonts-75dpi
+  
