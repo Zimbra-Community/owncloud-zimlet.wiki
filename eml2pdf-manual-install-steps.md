@@ -1,1 +1,22 @@
-# Work in progress
+# eml2pdf
+WebDAV Client / Nextcloud Zimlet has an option to convert EML to PDF. To enable this, you must choose Y when asked to install LibreOffice document preview and conversion feature during the installation script.
+
+Some additional manual steps are needed, that you can find below.
+
+## Ubuntu
+Remove repo installed broken wkhtmltopdf.
+
+      sudo apt-get remove --purge wkhtmltopdf
+      sudo apt-get autoremove
+
+Download the latest deb release from https://github.com/wkhtmltopdf/wkhtmltopdf/releases
+
+Example for Xenial
+
+      wget https://github.com/wkhtmltopdf/wkhtmltopdf/releases/download/0.12.5/wkhtmltox_0.12.5-1.xenial_amd64.deb
+      dpkg -i wkhtmltox_0.12.5-1.xenial_amd64.deb
+
+You may need to install additional dependencies.
+
+      apt install xfonts-75dpi
+ 
