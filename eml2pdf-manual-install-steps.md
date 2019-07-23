@@ -9,7 +9,7 @@ Remove repo installed broken wkhtmltopdf.
       sudo apt-get remove --purge wkhtmltopdf
       sudo apt-get autoremove
 
-Download the latest deb release from https://github.com/wkhtmltopdf/wkhtmltopdf/releases
+Download the latest deb release matching your Ubuntu from https://github.com/wkhtmltopdf/wkhtmltopdf/releases (click assets!)
 
 Example for Xenial
 
