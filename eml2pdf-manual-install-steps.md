@@ -20,6 +20,14 @@ You may need to install additional dependencies.
 
       apt install xfonts-75dpi
 
+Also make a symlink
+
+      ln -s /usr/local/bin/wkhtmltopdf /bin/wkhtmltopdf
+
+
+***
+
+
 ## CentOS
 Remove repo installed broken wkhtmltopdf.
 
@@ -36,3 +44,6 @@ You may need to install additional dependencies.
 
       yum install xorg-x11-fonts-75dpi
   
+Also make a symlink
+
+      ln -s /usr/local/bin/wkhtmltopdf /bin/wkhtmltopdf
